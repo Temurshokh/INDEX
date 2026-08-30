@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>INDEX — A field guide to what's true</title>
+<meta name="description" content="INDEX is a clean, sourced knowledge library covering science, technology, history, psychology, nature and culture.">
+<meta name="theme-color" content="#F7F5F1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%233648E0'/%3E%3Ctext x='50%25' y='58%25' font-family='Georgia,serif' font-size='15' fill='white' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a href="#app" class="skip-link">Skip to content</a>
+
+<!-- ==================== TOP BAR ==================== -->
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a class="brand" href="#/" data-nav="home" aria-label="INDEX home">
+      <span class="brand-mark" aria-hidden="true"></span> INDEX
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#/" data-nav="home" data-hash="/">Home</a>
+      <a href="#/category/science" data-nav="category" data-id="science" data-hash="/category/science">Science</a>
+      <a href="#/category/technology" data-nav="category" data-id="technology" data-hash="/category/technology">Technology</a>
+      <a href="#/category/history" data-nav="category" data-id="history" data-hash="/category/history">History</a>
+      <a href="#/category/psychology" data-nav="category" data-id="psychology" data-hash="/category/psychology">Psychology</a>
+      <a href="#/category/nature" data-nav="category" data-id="nature" data-hash="/category/nature">Nature</a>
+      <a href="#/category/culture" data-nav="category" data-id="culture" data-hash="/category/culture">Culture</a>
+      <a href="#/library" data-nav="library" data-hash="/library">Library</a>
+      <a href="#/about" data-nav="about" data-hash="/about">About</a>
+    </nav>
+
+    <div class="topbar-actions">
+      <button class="search-trigger" id="searchTrigger" aria-label="Search INDEX">
+        ⌕ <span>Search</span> <kbd>⌘K</kbd>
+      </button>
+      <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode"></button>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== APP ROOT ==================== -->
+<main id="app"></main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="brand"><span class="brand-mark" aria-hidden="true"></span> INDEX</div>
+        <p>A static, sourced knowledge library. No feed, no algorithm — just well-cited things worth knowing, organized like a library.</p>
+        <div class="footer-social">
+          <a class="icon-btn" href="#" data-nav="search" aria-label="Search">⌕</a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h5>Explore</h5>
+        <ul>
+          <li><a href="#/category/science" data-nav="category" data-id="science">Science</a></li>
+          <li><a href="#/category/technology" data-nav="category" data-id="technology">Technology</a></li>
+          <li><a href="#/category/history" data-nav="category" data-id="history">History</a></li>
+          <li><a href="#/category/psychology" data-nav="category" data-id="psychology">Psychology</a></li>
+          <li><a href="#/category/nature" data-nav="category" data-id="nature">Nature</a></li>
+          <li><a href="#/category/culture" data-nav="category" data-id="culture">Culture</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Connect</h5>
+        <ul>
+          <li><a href="#" data-legal="contact">Contact</a></li>
+          <li><a href="#/library" data-nav="library">Your library</a></li>
+          <li><a href="#" data-nav="article" data-id="dunning-kruger">Discussion preview</a></li>
+          <li><a href="#" data-legal="contact">Submit a correction</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Resources</h5>
+        <ul>
+          <li><a href="#/about" data-nav="about">About INDEX</a></li>
+          <li><a href="#" data-nav="search">Search the archive</a></li>
+          <li><a href="#" data-legal="accessibility">Accessibility</a></li>
+          <li><a href="#/category/science" data-nav="category" data-id="science">Sources &amp; citations</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h5>Legal</h5>
+        <ul>
+          <li><a href="#" data-legal="privacy">Privacy Policy</a></li>
+          <li><a href="#" data-legal="terms">Terms of Use</a></li>
+          <li><a href="#" data-legal="cookies">Cookie Policy</a></li>
+          <li><a href="#" data-legal="accessibility">Accessibility Statement</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© <span id="year">2026</span> INDEX Knowledge Project. All rights reserved.</div>
+      <div class="footer-bottom-links">
+        <a href="#" data-legal="privacy">Privacy</a>
+        <a href="#" data-legal="terms">Terms</a>
+        <a href="#" data-legal="cookies">Cookies</a>
+        <span>Built as a static site — no backend, no tracking.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ==================== SEARCH OVERLAY ==================== -->
+<div class="search-overlay" id="searchOverlay">
+  <div class="search-panel">
+    <div class="search-input-row">
+      ⌕
+      <input type="text" id="searchInput" placeholder="Search articles, topics, categories…" autocomplete="off" aria-label="Search">
+      <span class="esc" id="searchClose">ESC</span>
+    </div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<!-- ==================== LEGAL MODAL ==================== -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-panel" id="modalPanel"></div>
+</div>
+
+<!-- ==================== TOAST ==================== -->
+<div class="toast" id="toast"></div>
+
+<script src="data.js"></script>
+<script src="p2p.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
